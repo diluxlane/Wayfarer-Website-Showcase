@@ -74,7 +74,7 @@ through this showcase.
 - Based on VISITE by Gireesh Kumar Reddy, credited. Reuse permission was reported by the site owner as given directly, and does not replace any third-party rights.
 - VISITE was itself a creative reconstruction of an earlier Notosan reference recording. Wayfarer does not claim ownership of that reference.
 - This is an independent, non-commercial adaptation and is not affiliated with or endorsed by the original authors.
-- Presentation and management: Dilux Lane / Zyberlane.
+- Presentation and management: Zyberlane.
 
 ---
 
